@@ -1,3 +1,22 @@
 h1 {
     color: red;
 }
+
+.container {
+    display: flex;
+    /* border: 1px solid black; */
+    justify-content: space-between;
+    padding: 10px;
+    background-color: lightgray;
+}
+.container .card {
+    border: 1px solid gray;
+    padding: 5px;
+}
+.container .card2{
+   border: 1px solid blue;
+   padding: 5px;
+}
+.container .card2:hover{
+    background-color: lightblue;
+}

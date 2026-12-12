@@ -12,10 +12,12 @@ h1 {
 .container .card {
     border: 1px solid gray;
     padding: 5px;
+    border-radius: 5px;
 }
 .container .card2{
    border: 1px solid blue;
    padding: 5px;
+   border-radius: 5px;
 }
 .container .card2:hover{
     background-color: lightblue;

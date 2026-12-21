@@ -10,3 +10,11 @@ const container = document.querySelector('.container');
 btn2.addEventListener('click', function() {
     container.style.backgroundColor = 'lightblue';
 });
+
+function changeBackgroundColor() {
+    const colors = ['lightblue', 'lightgreen', 'lightpink', 'lightyellow', 'lightgray', 'red', 'orange'];
+    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    container.style.backgroundColor = randomColor;
+}
+
+btn2.addEventListener('click', changeBackgroundColor);

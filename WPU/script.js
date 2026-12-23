@@ -12,7 +12,7 @@ btn2.addEventListener('click', function() {
 });
 
 function changeBackgroundColor() {
-    const colors = ['lightblue', 'lightgreen', 'lightpink', 'lightyellow', 'lightgray', 'yellow', 'orange'];
+    const colors = ['lightblue', 'lightgreen', 'lightpink', 'lightgray', 'yellow', 'orange'];
     const randomColor = colors[Math.floor(Math.random() * colors.length)];
     container.style.backgroundColor = randomColor;
 }

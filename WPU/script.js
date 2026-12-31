@@ -18,3 +18,9 @@ function changeBackgroundColor() {
 }
 
 btn2.addEventListener('click', changeBackgroundColor);
+
+const btn3 = document.createElement('button');
+btn3.textContent = 'Click Me for Random Color';
+document.body.appendChild(btn3);
+
+btn3.addEventListener('click', changeBackgroundColor);

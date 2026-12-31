@@ -24,3 +24,15 @@ btn3.textContent = 'Click Me for Random Color';
 document.body.appendChild(btn3);
 
 btn3.addEventListener('click', changeBackgroundColor);
+
+let isColorChanged = false;
+
+btn3.addEventListener('click', function() {
+    if (!isColorChanged) {
+        changeBackgroundColor();
+        isColorChanged = true;
+    } else {
+        container.style.backgroundColor = '';
+        isColorChanged = false;
+    }
+});
